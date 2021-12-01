@@ -1,4 +1,4 @@
-### Comfortable working at:
+Comfortable working at:
 
 |Llama       |       Monday    |       Tuesday   |      Wednesday  |     Thursday    |    Friday    |
 |:---------: |   :---------:   |   :---------:   |   :---------:   |   :----------:  |  :---------: |          
@@ -13,7 +13,7 @@
 |Reinaldo    | 9-12 / 14-18    | 9-12 / 14-18    | 9-12 / 14-18    | 9-12 / 14-18    | 9-12 / 14-18 |
 |Rosa        |                 |                 |                 |                 |              |
 
-### Hours per week:
+Hours per week:
 
 - Áxil: _30h_;
 - Firewyni: _20h_;
