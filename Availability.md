@@ -15,13 +15,13 @@ Comfortable working at:
 
 Hours per week:
 
-- Áxil: _30h_;
-- Firewyni: _20h_;
-- Hajir: _20h_;
-- Inggrit: _20h_;
-- Laura: _10h_;
-- Maria: _10h_;
-- Moamin: _20h_; 
-- Rayane: _30h_;
-- Reinaldo: _35h_;
-- Rosa: _25h_;
+- Áxil: _30h_
+- Firewyni: _20h_
+- Hajir: _20h_
+- Inggrit: _20h_
+- Laura: _10h_
+- Maria: _10h_
+- Moamin: _20h_ 
+- Rayane: _30h_
+- Reinaldo: _35h_
+- Rosa: _25h_
