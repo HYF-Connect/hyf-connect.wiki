@@ -29,6 +29,7 @@
 ## Software Architecture
 [Moamin](https://github.com/Moamin-AbuEwaida)<br>
 [Rayane](https://github.com/rayanejsilva)<br>
+[Rosa](https://github.com/RosaMoran)<br>
 
 ## Quality Assurance
 [Áxil](https://github.com/bringmetheaxx)<br>
