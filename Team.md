@@ -41,6 +41,7 @@
 [Laura](https://github.com/lauraramirez220612)<br>
 [Moamin](https://github.com/Moamin-AbuEwaida)<br>
 [Rayane](https://github.com/rayanejsilva)<br>
+[Rosa](https://github.com/RosaMoran)<br>
 
 ## Supervision 
 [Dirk](https://github.com/dirk-jacobs)<br>
