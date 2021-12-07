@@ -6,13 +6,13 @@
   - [ ] _Given any browser when a user navigates to our URL then the site should appear with no errors showing the other pages of the website.
 
 - As a general user, I Want to see the logo of the community which redirect to the home page
-  - [ ] _Given any browser when a user xxxxx
+  - [ ] _Given any browser, when a user clicks over the logo will be redirected to the homepage
 
 - As a general user, I Want to see a section/ banner with a brief explanation of the website, so that I can decide if I’m interested in continuing or not
-  - [ ] _Given any browser when a user xxxxx
+  - [ ] _Given any browser, when a user accesses the site will find a first section, after the header, which consists of a banner with one or more images (carousel) explaining the idea of the platform.
 
 - As a general user, I Want to see a section with the project’s previews (cards), so that I can understand better what projects have been done by the community members.
-  - [ ] _Given any browser when a user xxxxx
+  - [ ] _Given any browser, when a user is in the homepage will find a section called "projects" 
 
 - As a general user, I Want to see a section with information about alumni, so that I can know more about them
   - [ ] _Given any browser when a user xxxxx
