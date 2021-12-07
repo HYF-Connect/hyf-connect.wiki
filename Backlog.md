@@ -21,12 +21,12 @@
   - [ ] _Given any browser, when a user access any of the pages will find a footer with all the social media links of the platform.
 
 - As a general user, I Want to know information about who is behind the construction of this website
-  - [ ] _Given any browser when a user xxxxx
+  - [ ] _Given any browser, when a user accesses the site will find in the menu bar one link to a page called "about us" which will show information about the creators and administrators of the platform.
 
 - As a User, as a  coach, or student of HYF, I Want to be able to create an account as a member using a username and a password, so that I can have total access to the platform safely
-  - [ ] _Given any browser when a user xxxxx
+  - [ ] _Given any browser, when a user accesses the site will find in the menu bar one link to a page called "sign in" which will let the user create an account with a username and a password.
 
-- As a registered user (student or coach), I Want to be able log-In safely to my account anytime I access it so that I can navigate freely on the site
+- As a registered user (student or coach), I Want to be able to log safely to my account anytime I access it so that I can navigate freely on the site
   - [ ] _Given any browser when a user xxxxx
 
 - As a registered user (student or coach), I Want to be able to create a profile and share information about me, so that members can contact me, know my experience, or any other info of interest
