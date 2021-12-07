@@ -50,10 +50,49 @@
 
 ## Should Haves
 
-- As a registered user (student or coach), I Want to be able to create a profile and share information about me, so that members can contact me, know my experience, or any other info of interest
+- As a general user, I Want to see some info about HYF So any people can know more about it
   - [ ] _Given any browser when a user xxxxx
 
-- As a registered user (student or coach), I Want to be able to create a profile and share information about me, so that members can contact me, know my experience, or any other info of interest
+- As a general user, I Want to see some pictures of the project and the creators of this website
+  - [ ] _Given any browser when a user xxxxx 
+
+- As a general user, I Want to find a list with information of the members of this community so that I can contact them
+  - [ ] _Given any browser when a user xxxxx 
+
+- As a general user, I Want to read some testimonials of students and coaches So I can know more about their experiences and backgrounds.
+  - [ ] _Given any browser when a user xxxxx 
+
+- As a general user, I Want to find a link to support the HYF community
+  - [ ] _Given any browser when a user xxxxx 
+
+- As a registered user (student or coach), I Want to receive a confirmation email when signing in
   - [ ] _Given any browser when a user xxxxx
+
+- As a registered user (student or coach), I Want to be able to reset my password, in case I forgot it.
+  - [ ] _Given any browser when a user xxxxx
+
+
+
+
+As a general user
+I Want to 
+As a general user I want to 
+As a general user I want to 
+Reinaldo Perez12:10
+As an alumni I want to read some news about the HYF program So that I can feel more connected with the HYF community.
+As a recruiter I want to access the profile of the students who are looking for a job. 
+As an alumni I want to post job offers.
+As a recruiter I want to read some testimonials from the companies who hired HYF graduates. 
+As a student 
+I Want to have a list of different IT events 
+So I could choose some of my interest
+Reinaldo Perez12:11
+As a student I want to keep informed about educational events to meet companies and interact with students and alumni to talk about their career.
+As an alumni I want to keep informed about networking opportunities, upcoming courses, masterclasses, etc. 
+As I coach I want to share some educational opportunities.
+As a student 
+I Want to have a forum 
+So students and coaches can interact 
+As I coach I want to give some technical support
 
 
