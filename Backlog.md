@@ -48,6 +48,7 @@
   - [ ] _Given any browser when a user xxxxx
 
 ## Should Haves
+> these will complete the user experience, but are not necessary.
 
 - As a general user, I Want to see some info about HYF So any people can know more about it
   - [ ] _Given any browser when a user xxxxx
@@ -94,22 +95,41 @@
 - As I coach I want to share some educational opportunities.
   - [ ] _Given any browser when a user xxxxx
 
+- As a student, I Want to have a forum, so students and coaches can interact 
+  - [ ] _Given any browser when a user xxxxx
+
+- As I coach I want to give some technical support, so that the students and the community can get the helps they need
+  - [ ] _Given any browser when a user xxxxx
+
 - As I coach I want to share some educational opportunities.
+  - [ ] _Given any browser when a user xxxxx
+
+## Could Haves
+> would be really cool to develop if there's time.
+
+- I Want to watch videos so that I can see the journeys of the graduates
+  - [ ] _Given any browser when a user xxxxx
+
+- As a general user I want to read some testimonials of students and coaches So I can know more about their experiences and backgrounds.
+  - [ ] _Given any browser when a user xxxxx
+
+- As a general user I Want to create my account through OAuth Standart with GitHub, Facebook, or Google so I can access it more safely
+  - [ ] _Given any browser when a user xxxxx
+
+- As a student, I Want to show my availability so I can find job opportunities available for me 
+  - [ ] _Given any browser when a user xxxxx
+
+- As a user, I want to filter the job offers by location, function, skills, and date. 
+  - [ ] _Given any browser when a user xxxxx
+
+- As an alumnus, I want a forum to share my skills and knowledge with the current students.
+  - [ ] _Given any browser when a user xxxxx
+
+- As a recruiter, I want to know the hiring metrics - numbers of graduates who found a job. 
   - [ ] _Given any browser when a user xxxxx
 
 
 
 
-
- 
-
-Reinaldo Perez12:11
-
- 
-
-As a student 
-I Want to have a forum 
-So students and coaches can interact 
-As I coach I want to give some technical support
 
 
