@@ -12,13 +12,13 @@
   - [ ] _Given any browser, when a user accesses the site will find a first section, after the header, which consists of a banner with one or more images (carousel) explaining the idea of the platform.
 
 - As a general user, I Want to see a section with the project’s previews (cards), so that I can understand better what projects have been done by the community members.
-  - [ ] _Given any browser, when a user is in the homepage will find a section called "projects" 
+  - [ ] _Given any browser, when a user is in the homepage will find a section called "projects" with four cards of some projects which will link to "projects" page.
 
 - As a general user, I Want to see a section with information about alumni, so that I can know more about them
-  - [ ] _Given any browser when a user xxxxx
+  - [ ] _Given any browser, when a user is in the homepage will find a section called "alumni" with three or four testimonial of former students. This section will be linked to "members" page.  
 
 - As a general user, I Want to see a footer with important info such as links to other related pages (Github, social media, HYF Official Website)
-  - [ ] _Given any browser when a user xxxxx
+  - [ ] _Given any browser, when a user access any of the pages will find a footer with all the social media links of the platform.
 
 - As a general user, I Want to know information about who is behind the construction of this website
   - [ ] _Given any browser when a user xxxxx
