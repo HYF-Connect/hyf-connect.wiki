@@ -2,7 +2,6 @@
 ## Must-Haves
 
 > these are necessary for basic usability
-### As a general user
 - As a general user, I want to go to other pages (About Us, Members, Projects, Contact us), so that I can see what the website has to offer.
   - [ ] _Given any browser when a user navigates to our URL then the site should appear with no errors showing the other pages of the website.
 
@@ -24,7 +23,7 @@
 - As a general user, I Want to know information about who is behind the construction of this website
   - [ ] _Given any browser when a user xxxxx
 
-- As a User, as a  coach or student of HYF, I Want to be able to create an account as a member using a username and a password, so that I can have total access to the platform safely
+- As a User, as a  coach, or student of HYF, I Want to be able to create an account as a member using a username and a password, so that I can have total access to the platform safely
   - [ ] _Given any browser when a user xxxxx
 
 - As a registered user (student or coach), I Want to be able log-In safely to my account anytime I access it so that I can navigate freely on the site
@@ -71,25 +70,43 @@
 - As a registered user (student or coach), I Want to be able to reset my password, in case I forgot it.
   - [ ] _Given any browser when a user xxxxx
 
+- As an alumnus, I want to read some news about the HYF program So that I can feel more connected with the HYF community.
+  - [ ] _Given any browser when a user xxxxx
+
+- As a recruiter, I want to be able to access the profile of the students who are looking for a job. 
+  - [ ] _Given any browser when a user xxxxx
+
+- As an alumnus, I want to post job offers so that I can share job opportunities to those who need it
+  - [ ] _Given any browser when a user xxxxx
+
+- As a recruiter, I want to read some testimonials from the companies that hired HYF graduates.
+  - [ ] _Given any browser when a user xxxxx
+
+- As a student, I Want to have a list of different IT events so that I could choose some of my interest
+  - [ ] _Given any browser when a user xxxxx
+
+- As a student, I want to keep informed about educational events to meet companies and interact with students and alumni to talk about their careers.
+  - [ ] _Given any browser when a user xxxxx
+
+- As an alumnus, I want to keep informed about networking opportunities, upcoming courses, masterclasses, etc.
+  - [ ] _Given any browser when a user xxxxx
+
+- As I coach I want to share some educational opportunities.
+  - [ ] _Given any browser when a user xxxxx
+
+- As I coach I want to share some educational opportunities.
+  - [ ] _Given any browser when a user xxxxx
 
 
 
-As a general user
-I Want to 
-As a general user I want to 
-As a general user I want to 
-Reinaldo Perez12:10
-As an alumni I want to read some news about the HYF program So that I can feel more connected with the HYF community.
-As a recruiter I want to access the profile of the students who are looking for a job. 
-As an alumni I want to post job offers.
-As a recruiter I want to read some testimonials from the companies who hired HYF graduates. 
-As a student 
-I Want to have a list of different IT events 
-So I could choose some of my interest
+
+
+ 
+
 Reinaldo Perez12:11
-As a student I want to keep informed about educational events to meet companies and interact with students and alumni to talk about their career.
-As an alumni I want to keep informed about networking opportunities, upcoming courses, masterclasses, etc. 
-As I coach I want to share some educational opportunities.
+
+ 
+
 As a student 
 I Want to have a forum 
 So students and coaches can interact 
