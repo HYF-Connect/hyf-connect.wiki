@@ -57,7 +57,7 @@ $ git checkout -b Login
 
 ```
 
-### Update your feature branch with the latest changes from development
+**Update your feature branch with the latest changes from development**
 
 
 ### Commit
