@@ -1,4 +1,4 @@
-## File/Folder Naming Conventions
+## File/Folder naming conventions
 
 1. Keep file and folder names short, but meaningful.
 2. Use hyphens to separate parts of the names, not spaces.
