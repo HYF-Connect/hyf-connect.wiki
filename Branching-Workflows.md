@@ -59,12 +59,6 @@ $ git checkout -b Login
 
 ### Update your feature branch with the latest changes from development
 
-```shell
-git checkout develop
-git pull
-git checkout feature-branch
-git rebase develop
-```
 
 ### Commit
 
