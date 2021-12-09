@@ -20,7 +20,7 @@ You can classify issues and pull request by applying a label and a milestone.
 |       design       | you can attach this to any issue or PR related to gather assets, website mock-up, user journeys, logo, create content to the page |
 |     front-end      | you can attach this to any issue or PR related to client-side of the application (HTML, JavaScript and CSS)                       |
 |      back-end      | you can attach this to any issue or PR related to server-side of the application (database, Node.js, REST API)                    |
-|      testing       | you can attach this to any issue or PR related to check the website for bugs and make the lists of defects for developers to fix  |
+|      quality-assurance     | you can attach this to any issue or PR related to check the website for bugs and make the lists of defects for developers to fix  |
 |     deployment     | you can attach this to any issue or PR related to deploy our application to Heroku                                                |
 
 ### LABELS
