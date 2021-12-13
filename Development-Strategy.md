@@ -26,6 +26,7 @@
 -  [ ] Create a form with first name, last name, email, password, and confirm password fields.
 
 -  [ ] Display a div on the left side of the form with a welcome message.
+-  [ ] Validation form. Make sure that user entered the right data, in the right format.
 
 -  [ ] Before the user is able to create an account, the user must click on a checkbox next to "I agree..." and then must click on the "Create account" button.
 
@@ -37,7 +38,9 @@
 
 -  [ ] When the user clicks the create account button, verify if the email already exists in the database.
 
--  [ ] If the user exists, send a error message.
+-  [ ] If the user exists, send an error message.
+
+- [ ] Check if user password has more than 6 characters.
 
 -  [ ] If the user does not exist, create a new user.
 
@@ -74,7 +77,7 @@
 
 -  [ ] Sending and receiving data from the client using RestAPI.
 
--  [ ] Validation checks.
+-  [ ] Validation checks. Check if the user filled all the mandatory fields, if format of fields such as email address is correct, e.g. name@email.com and user password has more than 6 characters.
 
 -  [ ] Redisplay the form with error information if there are any problems.
 
