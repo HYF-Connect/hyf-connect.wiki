@@ -10,9 +10,9 @@
 
 ### **`Front-end (milestone)`**
 
--  [ ] When the user enter the homepage he can see a banner with a join us button.
+-  [ ] When the user accesses the homepage, He can see a banner with a join us button.
 
--  [ ] When the user clicks the button he will be redirect to sign-up page.
+-  [ ] When the user clicks on the button, He will be redirect to sign-up page.
 
 </details>
 
@@ -23,7 +23,7 @@
 
 ### **`Front-end (milestone)`**
 
--  [ ] One column form with first name, last name, email, password, and confirm password fields.
+-  [ ] Create a form with first name, last name, email, password, and confirm password fields.
 
 -  [ ] Display a div on the left side of the form with a welcome message.
 
@@ -43,7 +43,6 @@
 
 -  [ ] Generate salty and hash password.
 
--  [ ] Send a welcome email after the user created an account.
 
 **`Database (label)`**
 
@@ -67,13 +66,13 @@
 
 -  [ ] Display Nationality, Type of the user, Class, Region, Skills and Languages fields in a drop-down list.
 
--  [ ] Validation form. Make sure user entered the right data, in the right format.
+-  [ ] Validation form. Make sure that user entered the right data, in the right format.
 
 -  [ ] When the entire form is filled and the submit button is pressed, the user goes to the my profile page or homepage?
 
 ### **`Back-End (milestone)`**
 
--  [ ] Receive data submitted by the user. Create a POST endpoint on the /submit-form route.
+-  [ ] Sending and receiving data from the client using RestAPI.
 
 -  [ ] Validation checks.
 
@@ -103,9 +102,9 @@
 
 ### **`Front-end (milestone)`**
 
--  [ ] When the user enter the homepage he can see a login button on the nav-bar.
+-  [ ] When the user enters the homepage, He can see a login button on the nav-bar.
 
--  [ ] When the user clicks the button he will be redirect to log-in page.
+-  [ ] When the user clicks on the button, He will be redirect to log-in page.
 
 </details>
 
