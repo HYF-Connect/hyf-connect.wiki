@@ -8,6 +8,8 @@
 - [ ] A link to contact us page
 - [ ] A button linked to login page
 
+<summary>Tasks</summary>
+
 # Create a Banner section
 - [ ] Create a div container class:
 - [ ] Add an image
