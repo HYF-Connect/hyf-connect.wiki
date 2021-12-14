@@ -41,12 +41,12 @@ Create a div
 * Add a button linked to members page
 
 # Create a footer
-Create a div
-Create a paragraph linked to Privacy Policy / terms and conditions page
-Insert the HYF-Connect logo
-Insert the copyright info
-Insert 3 social media logos
-Insert a paragraph
+* Create a div
+* Create a paragraph linked to Privacy Policy / terms and conditions page
+* Insert the HYF-Connect logo
+* Insert the copyright info
+* Insert 3 social media logos
+* Insert a paragraph
 
 
 
