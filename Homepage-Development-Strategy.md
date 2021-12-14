@@ -22,10 +22,10 @@ Create a div
 * Add 3 paragraphs 
 
 # Create Projects section
-Creates a div called
-Add a h2 title
-Add a h1 title
-Create 5 project cards
+* Creates a div called
+* Add a h2 title
+* Add a h1 title
+* Create 5 project cards
 1. Create 5 divs
 1. Add 5 project images
 1. Add 5 h5 titles
@@ -39,5 +39,14 @@ Create 5 project cards
 * Insert 3 paragraphs containing the testimonials
 * Insert 3 images of the alumni profile
 * Add a button linked to members page
+
+# Create a footer
+Create a div
+Create a paragraph linked to Privacy Policy / terms and conditions page
+Insert the HYF-Connect logo
+Insert the copyright info
+Insert 3 social media logos
+Insert a paragraph
+
 
 
