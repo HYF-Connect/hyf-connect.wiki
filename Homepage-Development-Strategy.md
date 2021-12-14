@@ -9,7 +9,7 @@
 - [ ] A button linked to `login` page
 
 
-- # Create a Banner section
+- ## Create a Banner section
 - [ ] Create a div container class:
 - [ ] Add an image
 - [ ] Add a h1 title
