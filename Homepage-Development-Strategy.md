@@ -2,10 +2,16 @@
 - [ ] Create a div
 - [ ] Use the HYF-Connect logo
 - [ ] Create a navbar
+
+<details>
+
 1. A link to projects page
 1. a link to members page
 1. a link to about us page
 1. a link to contact us page
+
+</details>
+
 - [ ] A button linked to login page
 
 # Create a Banner section
