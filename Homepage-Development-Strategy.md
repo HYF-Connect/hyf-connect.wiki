@@ -1,19 +1,19 @@
-# Create a Header section
-* Create a div
-* Use the HYF-Connect logo
-* Create a navbar
+## Create a Header section
+- [ ] Create a div
+- [ ] Use the HYF-Connect logo
+- [ ] Create a navbar
 1. A link to projects page
 1. a link to members page
 1. a link to about us page
 1. a link to contact us page
-* A button linked to login page
+- [ ] A button linked to login page
 
 # Create a Banner section
-* Create a div
-* Add an image
-* Add a h1 title
-* Add a paragraph
-* A button linked to join us page
+- [ ] Create a div
+- [ ] Add an image
+- [ ] Add a h1 title
+- [ ] Add a paragraph
+- [ ] A button linked to join us page
 
 # Create a Core Values section
 Create a div
