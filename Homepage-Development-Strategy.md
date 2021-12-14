@@ -1,6 +1,6 @@
 # Must-have
 
-- #### As a general user I Want to see the logo of the community which redirect to the home page and have a navigation menu  with links to projects, about, us, contact us, users profiles and join us button, so I can access all the information of the website.
+#### 1. As a general user, I Want to see the logo of the community which redirect to the home page and have a navigation menu  with links to projects, about, us, contact us, users profiles and join us button, so I can access all the information of the website.
 #### Given:
 
 ##### Create a Header section
@@ -13,6 +13,8 @@
 - A link to `contact us` page
 - [ ] A button linked to `login` page on the right side of the header
 
+#### 2. As a general user, I Want to see a section with a brief explanation of the website, so I can decide if I’m interested in continuing or not
+#### Given:
 
 - ## Create a Banner section
 - [ ] Create a div container class:
@@ -20,6 +22,10 @@
 - [ ] Add a h1 title
 - [ ] Add a paragraph
 - [ ] A button linked to `join us` page
+
+
+#### 4. 
+#### Given:
 
 - ## Create a Core Values section
 - [ ] Create a div container class:
@@ -37,6 +43,10 @@
 - Add 5 h5 titles
 - Add 5 paragraphs
 
+
+#### 5. 
+#### Given:
+
 - ## Create a Testimonials section
 - [ ] Create a div container class:
 - [ ] Add a h1 title
@@ -45,6 +55,10 @@
 - [ ] Insert 3 paragraphs containing the testimonials
 - [ ] Insert 3 images of the alumni profile
 - [ ] Add a button linked to members page
+
+
+#### 6. 
+#### Given:
 
 - ## Create a footer section
 - [ ] Create a div container class:
