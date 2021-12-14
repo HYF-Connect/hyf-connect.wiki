@@ -1,17 +1,17 @@
 - ## Create a Header section
 - [ ] Create a div container class:
-- [ ] Insert the HYF-Connect logo
-- [ ] Create a navbar with 4 links:
+- [ ] Insert the HYF-Connect logo on the left side of the header
+- [ ] Create a centered navbar with 4 links:
 - A link to `projects` page
 - A link to `member` page
 - A link to `about us` page
 - A link to `contact us` page
-- [ ] A button linked to `login` page
+- [ ] A button linked to `login` page on the right side of the header
 
 
 - ## Create a Banner section
 - [ ] Create a div container class:
-- [ ] Add an image
+- [ ] Add an image on the left side of the banner
 - [ ] Add a h1 title
 - [ ] Add a paragraph
 - [ ] A button linked to `join us` page
