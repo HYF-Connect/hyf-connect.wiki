@@ -5,8 +5,8 @@
 
 ##### Create a Header section
 - [ ] Create a div container class:
-- [ ] Insert the HYF-Connect logo on the left side of the header
-- [ ] Create a centered navbar with 4 links:
+- [ ] Insert the HYF-Connect logo with a link to the home page  on the left side of the header
+- [ ] Create a centred navbar with 4 links:
 - A link to `projects` page
 - A link to `member` page
 - A link to `about us` page
@@ -71,7 +71,7 @@
 - [ ] Create a paragraph linked to Privacy Policy / terms and conditions page
 - [ ] Insert the HYF-Connect logo
 - [ ] Insert the copyright info
-- [ ] Insert 3 social media logos
+- [ ] Insert 3 social media icons with their link
 - [ ] Insert a paragraph
 
 
