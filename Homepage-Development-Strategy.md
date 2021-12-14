@@ -17,7 +17,7 @@
 - [ ] A button linked to `join us` page
 
 - ## Create a Core Values section
-- [ ] Create a div
+- [ ] Create a div container class:
 - [ ] Add a h1 tittle
 - [ ] Add 3 images
 - [ ] Add 3 paragraphs 
@@ -33,7 +33,7 @@
 - Add 5 paragraphs
 
 - ## Create a Testimonials section
-- [ ] Create a div
+- [ ] Create a div container class:
 - [ ] Add a h1 title
 - [ ] Create 3 div
 - [ ] Insert 3 double quotes assets
