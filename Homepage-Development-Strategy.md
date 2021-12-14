@@ -25,7 +25,7 @@
 - [ ] A button linked to `join us` page
 
 
-#### 3. As a general user, I Want to see a section with a 
+#### 3. As a general user, I Want to see a section with the core values of the platform
 #### Given:
 
 #### Create a Core Values section
