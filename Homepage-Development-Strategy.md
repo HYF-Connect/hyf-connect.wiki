@@ -1,4 +1,9 @@
-- ## Create a Header section
+# Must-have
+
+- #### As a general user I Want to see the logo of the community which redirect to the home page and have a navigation menu  with links to projects, about, us, contact us, users profiles and join us button, so I can access all the information of the website.
+#### Given:
+
+##### Create a Header section
 - [ ] Create a div container class:
 - [ ] Insert the HYF-Connect logo on the left side of the header
 - [ ] Create a centered navbar with 4 links:
