@@ -13,10 +13,11 @@
 - A link to `contact us` page
 - [ ] A button linked to `login` page on the right side of the header
 
+
 #### 2. As a general user, I Want to see a section with a brief explanation of the website, so I can decide if I’m interested in continuing or not
 #### Given:
 
-- ## Create a Banner section
+#### Create a Banner section
 - [ ] Create a div container class:
 - [ ] Add an image on the left side of the banner
 - [ ] Add a h1 title
@@ -24,16 +25,21 @@
 - [ ] A button linked to `join us` page
 
 
-#### 4. 
+#### 3. As a general user, I Want to see a section with a 
 #### Given:
 
-- ## Create a Core Values section
+#### Create a Core Values section
 - [ ] Create a div container class:
 - [ ] Add a h1 tittle
 - [ ] Add 3 images
 - [ ] Add 3 paragraphs 
 
-- ## Create a Projects section
+
+
+#### 4. As a general user, I Want to see a section with the project’s previews (cards), so I can understand better what I will find on the website. 
+#### Given:
+
+#### Create a Projects section
 - [ ] Creates a div container class:
 - [ ] Add a h2 title
 - [ ] Add a h1 title
@@ -44,10 +50,10 @@
 - Add 5 paragraphs
 
 
-#### 5. 
+#### 5. As a general user, I Want to see a section with information about alumni, so I can know more about them 
 #### Given:
 
-- ## Create a Testimonials section
+#### Create a Testimonials section
 - [ ] Create a div container class:
 - [ ] Add a h1 title
 - [ ] Create 3 div
@@ -57,16 +63,18 @@
 - [ ] Add a button linked to members page
 
 
-#### 6. 
+#### 6. As a general user, I Want to see a footer with important info as a link to HYF website, Github as the rest of the site links
 #### Given:
 
-- ## Create a footer section
+#### Create a footer section
 - [ ] Create a div container class:
 - [ ] Create a paragraph linked to Privacy Policy / terms and conditions page
 - [ ] Insert the HYF-Connect logo
 - [ ] Insert the copyright info
 - [ ] Insert 3 social media logos
 - [ ] Insert a paragraph
+
+
 
 
 
