@@ -5,7 +5,7 @@
 
 ##### Create a Header section
 - [ ] Create a div container class:
-- [ ] Insert the HYF-Connect logo with a link to the home page  on the left side of the header
+- [ ] Insert the HYF-Connect logo with a link to the home page on the left side of the header
 - [ ] Create a centred navbar with 4 links:
 - A link to `projects` page
 - A link to `member` page
@@ -30,7 +30,7 @@
 
 #### Create a Core Values section
 - [ ] Create a div container class:
-- [ ] Add a h1 tittle
+- [ ] Add a h2 tittle
 - [ ] Add 3 images
 - [ ] Add 3 paragraphs 
 
@@ -41,13 +41,9 @@
 
 #### Create a Projects section
 - [ ] Creates a div container class:
+- [ ] Add a h3 title
 - [ ] Add a h2 title
-- [ ] Add a h1 title
-- [ ] Create 5 project cards:
-- Create 5 div class
-- Add 5 project images
-- Add 5 h5 titles
-- Add 5 paragraphs
+- [ ] Create a carousel (slide show) to show images of 5 projects
 
 
 #### 5. As a general user, I Want to see a section with information about alumni, so I can know more about them 
@@ -55,7 +51,7 @@
 
 #### Create a Testimonials section
 - [ ] Create a div container class:
-- [ ] Add a h1 title
+- [ ] Add a h2 title
 - [ ] Create 3 div
 - [ ] Insert 3 double quotes assets
 - [ ] Insert 3 paragraphs containing the testimonials
@@ -71,7 +67,7 @@
 - [ ] Create a paragraph linked to Privacy Policy / terms and conditions page
 - [ ] Insert the HYF-Connect logo
 - [ ] Insert the copyright info
-- [ ] Insert 3 social media icons with their link
+- [ ] Insert 3 social media icons with their links
 - [ ] Insert a paragraph
 
 
