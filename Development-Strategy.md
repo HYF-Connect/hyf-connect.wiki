@@ -50,7 +50,7 @@
 
 - [ ] Store user Information in the database
 
-- [ ]Send a success message to the user.
+- [ ] Send a success message to the user.
 
 
 **`Database (label)`**
