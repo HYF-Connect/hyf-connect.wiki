@@ -140,7 +140,6 @@
 -  [ ] If the user does not exist, send a error message.
 -  [ ] Compare hashed passwords in database and user input.
 -  [ ] User login with JWT Authentication.
--  [ ] Reset forgotten password.
 
 </details>
 <br>
