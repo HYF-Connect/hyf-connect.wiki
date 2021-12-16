@@ -36,17 +36,21 @@
 
 ### **`Back-End (milestone)`**
 
--  [ ] User can enter first name, last name, password, and email.
+- [ ] User can enter first name, last name, password, and email.
 
-- [ ] Verify If the email already exists in the database.
+- [ ] Verify if the email already exists in the database.
 
--  [ ] If the user exists, send an error message.
+- [ ] If the user exists, send an error message.
 
 - [ ] Check if user password has more than 6 characters.
 
--  [ ] If the user does not exist, create a new user.
+- [ ] If the user does not exist, create a new user.
 
--  [ ] Generate salty and hash password.
+- [ ] Generate salty and hash password.
+
+- [ ] Store user Information in the database
+
+- [ ]Send a success message to the user.
 
 
 **`Database (label)`**
