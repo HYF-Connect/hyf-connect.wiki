@@ -4,12 +4,13 @@
 [Maria](https://github.com/Maria2811-code)<br>
 
 ## Design/UX-UI
-[Áxil](https://github.com/bringmetheaxx)<br>
-[Firewyni](https://github.com/firity)<br>
 [Inggrit](https://github.com/inggritenovaleta)<br>
+[Reinaldo](https://github.com/perezrei)<br>
+[Firewyni](https://github.com/firity)<br>
+[Áxil](https://github.com/bringmetheaxx)<br>
 [Laura](https://github.com/lauraramirez220612)<br>
 [Maria](https://github.com/Maria2811-code)<br>
-[Reinaldo](https://github.com/perezrei)<br>
+
 
 ## Frontend
 [Firewyni](https://github.com/firity)<br>
