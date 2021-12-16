@@ -36,6 +36,8 @@
 
 ### **`Back-End (milestone)`**
 
+- [ ] Set up user routes.
+
 - [ ] User can enter first name, last name, password, and email.
 
 - [ ] Verify if the email already exists in the database.
