@@ -30,13 +30,15 @@
 
 -  [ ] Before the user is able to create an account, the user must click on a checkbox next to "I agree..." and then must click on the "Create account" button.
 
+-  [ ] When the user clicks the create account button, verify if the email already exists. If it exists, send a warning message.
+
 -  [ ] When the entire form is filled and the submit button is pressed, the user goes to the profile form screen.
 
 ### **`Back-End (milestone)`**
 
 -  [ ] User can enter first name, last name, password, and email.
 
--  [ ] When the user clicks the create account button, verify if the email already exists in the database.
+- [ ] Verify If the email already exists in the database.
 
 -  [ ] If the user exists, send an error message.
 
