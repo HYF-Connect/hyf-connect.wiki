@@ -1,4 +1,4 @@
-Comfortable working at:
+**Comfortable working at:**
 
 |Llama       |       Monday    |       Tuesday   |      Wednesday  |     Thursday    |    Friday    |
 |:---------: |   :---------:   |   :---------:   |   :---------:   |   :----------:  |  :---------: |          
@@ -14,18 +14,21 @@ Comfortable working at:
 |Rosa        | 20:00-00:00     |  20:00-00:00    |   20:00-00:00   |   20:00-00:00   |  20:00-00:00 |
 
 
-Availability during Christmas and New Year Holiday:
-
-|Llama       | 
-|:---------: |   :---------:   |  
-|Inggrit     |
-|Rayane      |
-|Inggrit     |
-|Inggrit     |
-|Inggrit     |
-|Inggrit     |
-|Inggrit     |
-|Inggrit     |
+**Availability during Christmas and New Year Holiday:** <br>
+Here is the information about when our team members would not be available during the holiday period.
+ 
+|Llama       |        On Holiday         |         Additional Remarks        |
+|:---------: |        :---------:        |             :---------:           |
+|Inggrit     |   24th-25th & 31st-1st    | Beside those days, I will be available to work, mostly during the night |
+|Rayane      |                           |                                                                         |
+|Moamin      |                           |                                                                         |
+|Reinaldo    |                           |                                                                         |
+|Rosa        |                           |                                                                         |
+|Áxil        |                           |                                                                         |
+|Firewyni    |                           |                                                                         |
+|Laura       |                           |                                                                         |
+|Maria       |                           |                                                                         |
+|Laura       |                           |                                                                         |
 
 Hours per week:
 
