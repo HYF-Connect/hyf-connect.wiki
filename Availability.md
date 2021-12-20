@@ -13,6 +13,20 @@ Comfortable working at:
 |Reinaldo    | 9-12 / 14-17    | 9-12 / 14-17    | 9-12 / 14-17    | 9-12 / 14-17    | 9-12 / 14-17 |
 |Rosa        | 20:00-00:00     |  20:00-00:00    |   20:00-00:00   |   20:00-00:00   |  20:00-00:00 |
 
+
+Availability during Christmas and New Year Holiday:
+
+|Llama       | 
+|:---------: |   :---------:   |  
+|Inggrit     |
+|Rayane      |
+|Inggrit     |
+|Inggrit     |
+|Inggrit     |
+|Inggrit     |
+|Inggrit     |
+|Inggrit     |
+
 Hours per week:
 
 - Áxil: _30h_
