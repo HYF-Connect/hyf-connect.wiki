@@ -5,10 +5,10 @@ Here is the information about when our team members would not be available durin
 |Llama       |        On Holiday         |         Additional Remarks        |
 |:---------: |        :---------:        |             :---------:           |
 |Inggrit     |   24th-25th & 31st-1st    | Beside those days, I will be available to work, mostly during the night |
-|Rayane      |       24th-26th & 29th-2nd                    |                                                                         |
+|Rayane      |   24th-26th & 29th-2nd    |                                                                         |
 |Moamin      |                           |                                                                         |
 |Reinaldo    |   24th-25th & 31st-1st    |The rest of the days I'll be working in the project mainly during the day|
-|Rosa        |                           |                                                                         |
+|Rosa        |   25th-26th & 31st-1st    |  I'll be available to work, normally during the night start at 20-00    |
 |Áxil        |                           |                                                                         |
 |Firewyni    |                           |                                                                         |
 |Laura       |                           |                                                                         |
@@ -29,7 +29,7 @@ Here is the information about when our team members would not be available durin
 |Moamin      |  15:00-19:00    |  15:00-19:00    |   15:00-19:00   |   15:00-19:00   |  15:00-19:00 |
 |Rayane      |  10:00-16:00    |  10:00-16:00    |   13:00-20:00   |   11:00-17:00   |  11:00-17:00 |
 |Reinaldo    | 9-12 / 14-17    | 9-12 / 14-17    | 9-12 / 14-17    | 9-12 / 14-17    | 9-12 / 14-17 |
-|Rosa        | 20:00-00:00     |  20:00-00:00    |   20:00-00:00   |   20:00-00:00   |  20:00-00:00 |
+|Rosa        | 20:00-00:00     |  20:00-00:00    |   20:00-00:00   |   22:00-00:00   |  20:00-00:00 |
 
 
 
