@@ -7,7 +7,7 @@ Here is the information about when our team members would not be available durin
 |Inggrit     |   24th-25th & 31st-1st    | Beside those days, I will be available to work, mostly during the night |
 |Rayane      |                           |                                                                         |
 |Moamin      |                           |                                                                         |
-|Reinaldo    |                           |                                                                         |
+|Reinaldo    |   24th-25th & 31st-1st    |The rest of the days I'll be working in the project mainly during the day|
 |Rosa        |                           |                                                                         |
 |Áxil        |                           |                                                                         |
 |Firewyni    |                           |                                                                         |
