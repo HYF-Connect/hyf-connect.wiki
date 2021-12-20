@@ -5,7 +5,7 @@ Here is the information about when our team members would not be available durin
 |Llama       |        On Holiday         |         Additional Remarks        |
 |:---------: |        :---------:        |             :---------:           |
 |Inggrit     |   24th-25th & 31st-1st    | Beside those days, I will be available to work, mostly during the night |
-|Rayane      |                           |                                                                         |
+|Rayane      |       24th-26th & 29th-2nd                    |                                                                         |
 |Moamin      |                           |                                                                         |
 |Reinaldo    |   24th-25th & 31st-1st    |The rest of the days I'll be working in the project mainly during the day|
 |Rosa        |                           |                                                                         |
