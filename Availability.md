@@ -13,7 +13,7 @@ Here is the information about when our team members would not be available durin
 |Firewyni    |                           |                                                                         |
 |Laura       |                           |                                                                         |
 |Maria       |                           |                                                                         |
-|Laura       |                           |                                                                         |
+|Hajir       |                           |                                                                         |
 
 
 **Comfortable working at:**
