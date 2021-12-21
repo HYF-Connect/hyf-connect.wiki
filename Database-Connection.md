@@ -1,4 +1,9 @@
-1. Set up a **PostgreSQL** database.
+1. Set up a **PostgreSQL** database. 
+
+     **1.1.** You can create a free account on an online provider such as [Elephant SQL](https://www.elephantsql.com/plans.html).
+
+     **1.2.** Or you can install one locally [PostgresSQL](https://www.postgresql.org/download/).
+
 
 2. Create a database called hyfconnect.
 
