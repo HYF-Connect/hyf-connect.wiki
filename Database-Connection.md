@@ -19,6 +19,8 @@ DB_PORT=5432
 DB_NAME=hyfconnect
 DB_USER=postgres
 DB_PASSWORD=1234567 
+EMAIL_ADDRESS=<your email here>
+EMAIL_PASSWORD=<your password here>
 USE_SSL=false
 
 ```
