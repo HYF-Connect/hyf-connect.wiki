@@ -137,7 +137,7 @@
 -  [ ] User can login with email and password
 -  [ ] Give an error if the password or email files are empty.
 -  [ ] Verify user email.
--  [ ] If the user does not exist, send a error message.
+-  [ ] If the user does not exist, send an error message.
 -  [ ] Compare hashed passwords in database and user input.
 -  [ ] User login with JWT Authentication.
 
