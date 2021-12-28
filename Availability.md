@@ -11,7 +11,7 @@ Here is the information about when our team members would not be available durin
 |Rosa        |   25th-26th & 31st-1st    |  I'll be available to work, normally during the night start at 20-00    |
 |Áxil        |                           |                                                                         |
 |Firewyni    |                           |                                                                         |
-|Laura       |                           |                                                                         |
+|Laura       |   24th-25th & 31st-1st    |                                                                         |
 |Maria       |                           |                                                                         |
 |Hajir       |                           |                                                                         |
 
