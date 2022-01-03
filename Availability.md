@@ -20,7 +20,7 @@ Here is the information about when our team members would not be available durin
 
 |Llama       |       Monday    |       Tuesday   |      Wednesday  |     Thursday    |    Friday    |
 |:---------: |   :---------:   |   :---------:   |   :---------:   |   :----------:  |  :---------: |          
-|Áxil        | 14-18 / 19-23   |  10-13 / 14-18  |  14-18 / 19-23  |  10-13 / 14-18  |      10-13   |
+|Áxil        |      18-23      |       18-23     |       18-23     |      18-23      |     14-18    |
 |Firewyni    |   18:00-23:00   |   09:00-14:00   |    09:00-12:00  |   15:00-18:00   |  10:00-15:00 |
 |Hajir       |   09:00-13:00   |   09:00-13:00   |    09:00-13:00  |   09:00-13:00   |  09:00-13:00 |
 |Inggrit     | 09:00 - 17:00   |  10-13 / 21-23  |  09-15 / 21-23  |  09-13 / 21-23  | 08-10 / 21-23|
@@ -35,7 +35,7 @@ Here is the information about when our team members would not be available durin
 
 Hours per week:
 
-- Áxil: _30h_
+- Áxil: _24h_
 - Firewyni: _20h_
 - Hajir: _20h_
 - Inggrit: _20h_
