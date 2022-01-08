@@ -20,6 +20,13 @@ Make sure you start from the development branch when creating a new feature bran
 
 Use `git status` or `git branch` to check the current branch you are on.
 
+**Tip**
+If you have an error and don't create the `new feature branch` from the `development branch` you can delete it by following these steps:
+
+1. From the terminal make sure you are in the `development branch`
+2. Use the following command to `Delete Local Branch` `$ git branch -d <branch_name>` `$ git branch -D <branch_name>`
+3. Now you can recreate your branch from `development branch` 
+
 ### Update the development branch
 
 Start with an updated local development branch by checking out the development branch and pulling changes:
