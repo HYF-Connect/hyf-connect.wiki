@@ -20,12 +20,7 @@ Make sure you start from the development branch when creating a new feature bran
 
 Use `git status` or `git branch` to check the current branch you are on.
 
-**Tip**
-If you have an error and don't create the `new feature branch` from the `development branch` you can delete it by following these steps:
 
-1. From the terminal make sure you are in the `development branch`
-2. Use the following command to `Delete Local Branch` `$ git branch -d <branch_name>` `$ git branch -D <branch_name>`
-3. Now you can recreate your branch from `development branch` 
 
 ### Update the development branch
 
@@ -65,6 +60,22 @@ $ git checkout -b Login
 ```
 
 **Update your feature branch with the latest changes from development**
+
+### Delete local branch
+
+Suppose you made a mistake and didn’t create `new feature branch` from the `development branch`, you can delete it by using one of the following commands: 
+
+```shell
+
+$ git branch -d <branch_name>
+$ git branch -D <branch_name> # Force-delete un-merged branches
+
+
+```
+
+1. From the terminal make sure you are in the `development branch`. Use `git status` or `git branch` to check it.
+2. Use one of the commands mentioned above to **delete your local branch**.
+3. Now you can create your feature branch from `development branch`.
 
 
 ### Commit
@@ -116,3 +127,16 @@ When the linked pull request is merged into the development branch, its linked i
 ### Merge a Pull Request
 
 After your code passes **Code Review** and receive an approval from the **Architecture team** (Rayane or Moamin), your PR will be merged into development branch.
+
+###  Fixing issues and bugs found in the `development branch`
+
+If you **fix** something from a previous task. **Don't reuse your old branch**.
+
+Create a _**new issue**_ and a _**new branch**_ from the `development branch` with the `fix` in the beginning, issue number and descriptive name. everything lowercase and separate by -.
+
+```shell
+fix-41-header
+```
+Everything related to fix header it will be done in this branch. It is not necessary to create one issue for every change.
+
+Don't forget to communicate that you are working on these adjustments. It is important to keep everyone updated.
