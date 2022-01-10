@@ -24,4 +24,4 @@ EMAIL_PASSWORD=<your password here>
 USE_SSL=false
 
 ```
-4. You can use `npm run db` script to run the database locally.
+4. You can use `npm run dev:api` script to run the database locally.
