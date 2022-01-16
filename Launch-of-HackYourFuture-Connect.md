@@ -1,0 +1,14 @@
+On the 20th of January, we launch our app, HackYourFuture Connect.
+This is the agenda of the presentation:
+
+* Introduction : [Maria](https://github.com/Maria2811-code)<br>
+* The idea : [Firewyni](https://github.com/firity)<br>
+*  Who are we : [Laura](https://github.com/lauraramirez220612)<br>
+*  Agile Development Process :[Rayane](https://github.com/rayanejsilva)<br>
+*  Tools and Technologies : [Hajir](https://github.com/Hajir-pro)<br>
+*  Workflow : [Rayane](https://github.com/rayanejsilva)<br>
+*  Design : [Inggrit E Novaleta](https://gist.github.com/inggritenovaleta
+*  Frontend : [Rosa](https://github.com/RosaMoran)<br>
+*  Backend : [Moamin](https://github.com/Moamin-AbuEwaida)<br>
+*  Demo : [Reinaldo](https://github.com/perezrei)<br>
+*  Q&A Session
