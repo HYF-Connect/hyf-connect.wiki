@@ -7,7 +7,7 @@ This is the agenda of the presentation:
 *  Agile Development Process :[Rayane](https://github.com/rayanejsilva)<br>
 *  Tools and Technologies : [Hajir](https://github.com/Hajir-pro)<br>
 *  Workflow : [Rayane](https://github.com/rayanejsilva)<br>
-*  Design : [Inggrit E Novaleta](https://gist.github.com/inggritenovaleta
+*  Design : [Inggrit E Novaleta](https://gist.github.com/inggritenovaleta)<br>
 *  Frontend : [Rosa](https://github.com/RosaMoran)<br>
 *  Backend : [Moamin](https://github.com/Moamin-AbuEwaida)<br>
 *  Demo : [Reinaldo](https://github.com/perezrei)<br>
