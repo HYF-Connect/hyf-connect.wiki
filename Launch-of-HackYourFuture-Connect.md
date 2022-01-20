@@ -12,3 +12,7 @@ This is the agenda of the presentation:
 *  Backend : [Moamin](https://github.com/Moamin-AbuEwaida)<br>
 *  Demo : [Reinaldo](https://github.com/perezrei)<br>
 *  Q&A Session
+
+Some Links
+* [Video](https://www.powtoon.com/s/fnKiCzd43IH/1/m/s)
+* [Presentation](https://www.canva.com/design/DAE09HF0sR0/share/preview?token=QbAT7mhiFyDArOuqDiNIew[…]tm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
